@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Criando meu primeiro formulário</h1>
+    <hr>
+
+    <form action="">
+        <h2>Cadastro de informações pessoais</h2>
+
+        <p>Digite seu nome e sobrenome:</p> 
+        <label for="nome_sobrenome"> Nome e sobrenome:</label>
+        <input type="text" name="nome_sobrenome" placeholder="Fulano de souza">
+
+        <p>Selecione seu gênero:</p>
+        <input type="radio" name="genero" value="M">
+        <label for="genero">Masculino</label> <br>
+
+        <input type="radio" name="genero" value="F">
+        <label for="genero">Feminino</label> <br>
+
+        <input type="radio" name="genero" value="O">
+        <label for="genero">Outro</label> <br>
+
+        <p>Selecione os meios de transporte que você usa:</p>
+        <input type="checkbox" name="transporte" value="carro">
+        <label for="transporte">Carro</label> <br>
+
+        <input type="checkbox" name="transporte" value="metro">
+        <label for="transporte">Metrô</label> <br>
+
+        <input type="checkbox" name="transporte" value="onibus">
+        <label for="transporte">Ônibus</label> <br>
+
+        <input type="checkbox" name="transporte" value="moto">
+        <label for="transporte">Moto</label> <br>
+
+        <input type="checkbox" name="transporte" value="bike">
+        <label for="transporte">Bike</label> <br>
+
+        <p>Selecione o seu tamanho de camisa:</p>
+        <select name="tamanho_camisa">
+            <option value="GG">Extra grande</option>
+            <option value="G">Grande</option>
+            <option value="M">Médio</option>
+            <option value="P">Pequeno</option>
+        </select>
+
+        <fieldset>
+            <legend>Aceite os termos antes de continuar</legend>
+            <input type="checkbox" name="aceite" value="ok" required>
+            <label for="aceite">Aceito tudo!</label>
+        </fieldset>
+
+        <br><br>
+
+        <img src="img/bolinho.gif" alt="bolinho" width="200px">
+
+        <a href="https://www.fiap.com.br" target="_blank">
+            <img src="img/cachorro.gif" alt="cachorro safado" width="200px" >
+        </a>
+            
+    </form>
+</body>
+</html>
